@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ian Arredondo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-box">
+
+  <div class="site-title-block">
+    <h1 class="site-title">Ian Arredondo</h1>
+    <p class="tagline">Computer Science Student &middot; Builder &middot; San Antonio, TX</p>
+    <p class="top-links">
+      <a href="mailto:ianarredondo2004@gmail.com">Email</a>
+      <span class="footer-divider">&middot;</span>
+      <a href="https://www.linkedin.com/in/ian-arredondo-412939329" target="_blank" rel="noopener">LinkedIn</a>
+      <span class="footer-divider">&middot;</span>
+      <a href="https://github.com/1anArr3d" target="_blank" rel="noopener">GitHub</a>
+      <span class="footer-divider">&middot;</span>
+      <a href="IanArredondo_Resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+    </p>
+  </div>
+
+  <div class="box-row row-stretch">
+    <div class="box" id="photo">
+      <div class="box-content photo-box-content">
+        <img src="IMG_9086.jpg" alt="Ian Arredondo" class="profile-photo">
+      </div>
+    </div>
+
+    <div class="box" id="about">
+      <div class="section-title">About</div>
+      <div class="box-content">
+        <p>
+          I am a Computer Science student at Texas A&M University San Antonio finishing my degree in December 2026. I build data systems and production software that solve real problems, from live auction intelligence platforms to AI powered campus tools. My work spans API integration, data pipeline engineering, AI and RAG systems, process automation, and technical communication. Based in San Antonio, open to opportunities across Texas.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="box-row">
+    <div class="box" id="swiftlot">
+      <div class="section-title">SwiftLot</div>
+      <div class="box-content">
+        <p>
+          SwiftLot is a live auction intelligence platform built on top of Autura Marketplace, one of the largest salvage vehicle auction networks in the country. What started as a tool to help my dad navigate car auctions grew into a production system that has tracked over 27,000 vehicle sales nationwide since February 2026. The platform aggregates real-time bid data via server-sent events, provides Texas vehicles with odometer history from state inspection records, and archives final sale prices to a growing PostgreSQL database at auction close. The visualizations below are pulled straight from that live database, showing where the auctions happen, what's actually selling, and how price moves with volume week to week.
+        </p>
+        <div class="tech-tags">
+          <span>Python</span>
+          <span>FastAPI</span>
+          <span>React</span>
+          <span>PostgreSQL</span>
+          <span>ETL Pipelines</span>
+        </div>
+        <a class="link-button" href="https://github.com/1anArr3d/SwiftLot" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+        <a class="link-button" href="https://www.swift-lot.com/" target="_blank" rel="noopener">View Live Site &rarr;</a>
+        <div class="tableau-embed">
+          <iframe title="SwiftLot" src="https://public.tableau.com/shared/GXSSWC37C?:showVizHome=no&:embed=true" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+
+    <div class="box" id="jagunify">
+      <div class="section-title">JagUnify</div>
+      <div class="box-content">
+        <p>
+          JagUnify started as a capstone project built around a real problem. New students, especially international students, had no single reliable place to get answers about courses, admissions, or financial aid, and TAMUSA's own catalog site often left them stuck at dead ends. Working with a team, I built an AI-powered academic advisor chatbot that answers those questions with citations back to the official catalog, and refuses to answer when it can't back one up. It's grounded in 1,736 indexed courses across 30 plus departments, retrieved through vector search and reranking, and evaluated at 100% accuracy across a 20-case test suite. Below is a look inside that knowledge base.
+        </p>
+        <div class="tech-tags">
+          <span>Python</span>
+          <span>LlamaIndex</span>
+          <span>ChromaDB</span>
+          <span>RAG</span>
+          <span>Vector Databases</span>
+        </div>
+        <a class="link-button" href="https://github.com/1anArr3d/JagUnify" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+        <div class="powerbi-embed">
+          <iframe title="JagUnify" src="https://app.powerbi.com/view?r=eyJrIjoiYzU0ZTI1OGYtZjQyYi00YjgwLTg3YjItNGU0MzFjMTk5OWE3IiwidCI6IjNjYjlmNTQxLWFmYjEtNDBhNC1iODM5LTUxZjJiNDdlMjNhNSJ9" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Ian Arredondo</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
