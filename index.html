@@ -35,18 +35,18 @@
       <div class="section-title">About</div>
       <div class="box-content">
         <p>
-          I am a Computer Science student at Texas A&M University San Antonio finishing my degree in December 2026. I build data systems and production software that solve real problems, from live auction intelligence platforms to AI powered campus tools. My work spans API integration, data pipeline engineering, AI and RAG systems, process automation, and technical communication. Based in San Antonio, open to opportunities across Texas.
+          I am a Computer Science student at Texas A&M University San Antonio finishing my degree in December 2026. I build data systems that solve real problems, two of them running in production right now. My work spans data pipeline engineering, analytics and BI, AI and RAG systems, and process automation. Based in San Antonio, open to opportunities across Texas.
         </p>
       </div>
     </div>
   </div>
 
-  <div class="box-row">
+  <div class="box-row row-stretch">
     <div class="box" id="swiftlot">
       <div class="section-title">SwiftLot</div>
       <div class="box-content">
         <p>
-          SwiftLot is a live auction intelligence platform built on top of Autura Marketplace, one of the largest salvage vehicle auction networks in the country. What started as a tool to help my dad navigate car auctions grew into a production system that has tracked over 27,000 vehicle sales nationwide since February 2026. The platform aggregates real-time bid data via server-sent events, provides Texas vehicles with odometer history from state inspection records, and archives final sale prices to a growing PostgreSQL database at auction close. The visualizations below are pulled straight from that live database, showing where the auctions happen, what's actually selling, and how price moves with volume week to week.
+          SwiftLot is a live auction intelligence platform built on one of the largest salvage vehicle auction networks in the country. What started as a tool to help my dad navigate car auctions grew into a production system that has tracked over 27,000 vehicle sales nationwide since February 2026, now serving 1,000+ unique visitors a month. The platform aggregates real time bid data via server sent events, enriches Texas vehicles with odometer history from state inspection records, and archives final sale prices to a growing PostgreSQL database at auction close. The visualizations below are pulled straight from that live database, showing where the auctions happen, what's actually selling, and how price moves with volume week to week.
         </p>
         <div class="tech-tags">
           <span>Python</span>
@@ -57,8 +57,29 @@
         </div>
         <a class="link-button" href="https://github.com/1anArr3d/SwiftLot" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
         <a class="link-button" href="https://www.swift-lot.com/" target="_blank" rel="noopener">View Live Site &rarr;</a>
-        <div class="tableau-embed">
+        <div class="tableau-embed zoom-60">
           <iframe title="SwiftLot" src="https://public.tableau.com/shared/GXSSWC37C?:showVizHome=no&:embed=true" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+
+    <div class="box" id="ontimesa">
+      <div class="section-title">OnTimeSA</div>
+      <div class="box-content">
+        <p>
+          OnTimeSA answers a question a bus schedule can't: how reliably do San Antonio's buses actually run? It polls VIA Metropolitan Transit's live vehicle feeds every two minutes and compares them against the published timetable across 89 routes and 6,097 stops, building a record of what riders actually experience. The finding that surprised me most was that the worst performing routes keep schedule barely half the time, and the timetable hides it, because trips running early and trips running late cancel out in an average. It also detects bus bunching, where two buses scheduled fifteen minutes apart arrive within a minute of each other and leave the gap before them unserved. Riders can look up their exact boarding and exit stops to see how that specific segment has actually performed.
+        </p>
+        <div class="tech-tags">
+          <span>Python</span>
+          <span>FastAPI</span>
+          <span>React</span>
+          <span>PostgreSQL</span>
+          <span>GTFS Realtime</span>
+        </div>
+        <a class="link-button" href="https://github.com/1anArr3d/OnTimeSA" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+        <a class="link-button" href="https://ontimesa.org/" target="_blank" rel="noopener">View Live Site &rarr;</a>
+        <div class="powerbi-embed zoom-half">
+          <iframe title="OnTimeSA" src="https://app.powerbi.com/view?r=eyJrIjoiMDhlZjM2MDYtMjE5My00ZTcyLTlhMzUtNmI3MTdjMzU5ZDc1IiwidCI6IjNjYjlmNTQxLWFmYjEtNDBhNC1iODM5LTUxZjJiNDdlMjNhNSJ9" frameborder="0" allowfullscreen></iframe>
         </div>
       </div>
     </div>
@@ -67,8 +88,7 @@
       <div class="section-title">JagUnify</div>
       <div class="box-content">
         <p>
-          JagUnify started as a capstone project built around a real problem. New students, especially international students, had no single reliable place to get answers about courses, admissions, or financial aid, and TAMUSA's own catalog site often left them stuck at dead ends. Working with a team, I built an AI-powered academic advisor chatbot that answers those questions with citations back to the official catalog, and refuses to answer when it can't back one up. It's grounded in 1,736 indexed courses across 30 plus departments, retrieved through vector search and reranking, and evaluated at 100% accuracy across a 20-case test suite. Below is a look inside that knowledge base.
-        </p>
+          JagUnify started as a capstone project built around a real problem. New students, especially international students, had no reliable place to get answers about courses, admissions, or financial aid, and TAMUSA's own catalog site often left them at dead ends. Working with a team of five, I built an AI powered academic advisor that answers those questions with citations back to the official catalog, and refuses when it can't back one up. It's grounded in 2,028 indexed records across 30 plus departments, retrieved through vector search and cross encoder reranking, and evaluated at 100% accuracy across a 20 case test suite. I owned the backend, data pipeline, retrieval system, and the Power BI analytics below, which break the knowledge base down by department and level.        </p>
         <div class="tech-tags">
           <span>Python</span>
           <span>LlamaIndex</span>

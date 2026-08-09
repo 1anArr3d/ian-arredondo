@@ -11,6 +11,8 @@
   --maroon-light: #8a2c39;
   --swiftlot-navy: #0d1b2e;
   --swiftlot-navy-light: #182940;
+  --ontimesa-green: #3a5f4a;
+  --ontimesa-green-light: #4d7a61;
 }
 
 * {
@@ -115,6 +117,12 @@ body{
   height: auto;
 }
 
+#ontimesa {
+  flex: 1 1 0%;
+  min-width: 420px;
+  height: auto;
+}
+
 #jagunify {
   flex: 1 1 0%;
   min-width: 420px;
@@ -157,6 +165,31 @@ body{
   border: none;
 }
 
+/* Force a visual 50% zoom on an embed by rendering the iframe at 200%
+   and scaling it back down. Works because the viz renders at 100% native,
+   so scale(0.5) shows it at half size. Reusable on any embed wrapper. */
+.zoom-half iframe {
+  width: 200%;
+  height: 200%;
+  transform: scale(0.5);
+  transform-origin: top left;
+}
+
+.zoom-75 iframe {
+  width: 133.33%;
+  height: 133.33%;
+  transform: scale(0.75);
+  transform-origin: top left;
+}
+
+.zoom-60 iframe {
+  width: 166.67%;
+  height: 166.67%;
+  transform: scale(0.6);
+  transform-origin: top left;
+}
+
+
 .section-title {
   background: var(--navy);
   color: #fff;
@@ -174,6 +207,10 @@ body{
 
 #swiftlot .section-title {
   background: var(--swiftlot-navy);
+}
+
+#ontimesa .section-title {
+  background: var(--ontimesa-green);
 }
 
 .box-content {
@@ -229,6 +266,16 @@ p {
   border-color: var(--swiftlot-navy-light);
 }
 
+#ontimesa .link-button {
+  background: var(--ontimesa-green);
+  border-color: var(--ontimesa-green);
+}
+
+#ontimesa .link-button:hover {
+  background: var(--ontimesa-green-light);
+  border-color: var(--ontimesa-green-light);
+}
+
 .photo-box-content {
   padding: 0;
 }
@@ -273,6 +320,12 @@ p {
   background: color-mix(in srgb, var(--swiftlot-navy) 12%, white);
   border: 1px solid color-mix(in srgb, var(--swiftlot-navy) 30%, white);
   color: color-mix(in srgb, var(--swiftlot-navy) 75%, black);
+}
+
+#ontimesa .tech-tags span {
+  background: color-mix(in srgb, var(--ontimesa-green) 12%, white);
+  border: 1px solid color-mix(in srgb, var(--ontimesa-green) 30%, white);
+  color: color-mix(in srgb, var(--ontimesa-green) 75%, black);
 }
 
 #jagunify .tech-tags span {
