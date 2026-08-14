@@ -351,3 +351,53 @@ footer p {
   margin: 0 8px;
   color: var(--border);
 }
+
+/* ---- Mobile / narrow screens ---- */
+@media (max-width: 768px) {
+  body {
+    padding: 20px 10px;
+  }
+
+  .page-box {
+    max-width: 100%;
+    padding: 0 16px 24px;
+  }
+
+  /* Stack every column vertically and let each fill the width */
+  .box-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  .box,
+  #photo,
+  #about,
+  #swiftlot,
+  #ontimesa,
+  #jagunify {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Scale the oversized desktop type down to phone-readable sizes */
+  .site-title {
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+
+  .link-button {
+    font-size: 0.95rem;
+    padding: 8px 14px;
+  }
+
+  .tech-tags span,
+  .skills-tags span {
+    font-size: 0.9rem;
+  }
+}
